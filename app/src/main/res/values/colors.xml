@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ១. ពណ៌ស្តង់ដាររបស់ Android (ទុកកុំលុប ការពារ Error Theme) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ២. ពណ៌ផ្ទៃខាងក្រោយ (Backgrounds) -->
+    <color name="bg_dark">#0F172A</color>       <!-- ខៀវងងឹត (សម្រាប់ដាក់បាតក្រោម Gradient) -->
+    <color name="bg_lighter">#1E293B</color>    <!-- ខៀវស្រាលជាងបន្តិច (សម្រាប់ Menu ឬ Card) -->
+    <color name="input_bg">#334155</color>      <!-- ពណ៌ប្រផេះខៀវ (សម្រាប់ប្រអប់អក្សរ) -->
+
+    <!-- ៣. ពណ៌សំខាន់របស់ App (Branding) -->
+    <color name="crypto_blue">#38BDF8</color>   <!-- ពណ៌ខៀវភ្លឺ (សម្រាប់ប៊ូតុង និង Icon) -->
+    <color name="text_hint">#94A3B8</color>     <!-- ពណ៌អក្សររាងស្រាលៗ (Hints) -->
+
+    <!-- ៤. ពណ៌សម្រាប់ធ្វើ Gradient (ពណ៌លាយ) -->
+    <color name="gradient_start">#6366F1</color> <!-- ពណ៌ស្វាយ -->
+    <color name="gradient_end">#0EA5E9</color>   <!-- ពណ៌ផ្ទៃមេឃ -->
+
+    <!-- ៥. ពណ៌សញ្ញាទីផ្សារ (Status Indicators) -->
+    <color name="green">#00E676</color>         <!-- បៃតង (សម្រាប់តម្លៃឡើង) -->
+    <color name="red">#FF5252</color>           <!-- ក្រហម (សម្រាប់តម្លៃចុះ) -->
+</resources>

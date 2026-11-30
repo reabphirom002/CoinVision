@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main_gradient"
+    android:orientation="vertical">
+
+    <!-- Header (Back Button & Title) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/white"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About App"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+
+    <!-- ScrollView (សម្រាប់អូសមើលអត្ថបទវែងៗ) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="40dp">
+
+            <!-- Logo & App Name -->
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@mipmap/ic_launcher"
+                android:layout_gravity="center_horizontal"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CoinVision"
+                android:textColor="@color/white"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Version 1.0.0"
+                android:textColor="@color/text_hint"
+                android:textSize="14sp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"/>
+
+            <!-- ១. សេចក្តីផ្តើម -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CoinVision គឺជាកម្មវិធីទូរស័ព្ទដៃដ៏ទំនើបមួយដែលត្រូវបានបង្កើតឡើងក្នុងគោលបំណងសម្រួលដល់ការតាមដានទីផ្សាររូបិយប័ណ្ណឌីជីថល (Cryptocurrency) និងគ្រប់គ្រងការវិនិយោគផ្ទាល់ខ្លួន (Portfolio Management) យ៉ាងមានប្រសិទ្ធភាព។"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="30dp"/>
+
+            <!-- ២. គោលបំណង (Mission) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mission &amp; Vision"
+                android:textColor="@color/crypto_blue"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="កម្មវិធីនេះត្រូវបានអភិវឌ្ឍឡើងជាផ្នែកមួយនៃការសិក្សាស្រាវជ្រាវលើជំនាញ Android App Development។ គោលដៅចម្បងគឺដើម្បីផ្តល់នូវបទពិសោធន៍ប្រើប្រាស់ដ៏រលូន សុវត្ថិភាព និងទាន់សម័យ សម្រាប់អ្នកដែលស្រលាញ់វិស័យបច្ចេកវិទ្យា Blockchain ។"
+                android:textColor="#E0E0E0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp"/>
+
+            <!-- ៣. លក្ខណៈពិសេស (Key Features) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Key Features"
+                android:textColor="@color/crypto_blue"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Real-time Market: ទិន្នន័យទីផ្សារផ្ទាល់ពី CoinGecko API.\n• Portfolio Tracking: កត់ត្រានិងគ្រប់គ្រងកាក់ដែលបានទិញទុក។\n• User Account: ប្រព័ន្ធចុះឈ្មោះ និងចូលប្រើប្រាស់ដែលមានសុវត្ថិភាព។\n• Modern UI: រចនាបទបែប Dark Mode និង Gradient ស្រស់ស្អាត។"
+                android:textColor="#E0E0E0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="6dp"
+                android:layout_marginTop="8dp"/>
+
+            <!-- ៤. បច្ចេកវិទ្យា (Tech Stack) -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Technology Stack"
+                android:textColor="@color/crypto_blue"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Language: Java\n• Architecture: MVVM\n• Network: Retrofit &amp; GSON\n• Database: Room Database\n• DI: Hilt (Dagger)\n• Image Loading: Glide"
+                android:textColor="#E0E0E0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="6dp"
+                android:layout_marginTop="8dp"/>
+
+            <!-- ៥. Developer Info -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#40FFFFFF"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Developed with ❤️ by PHIROM"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contact: phirommanager@email.com"
+                android:textColor="@color/text_hint"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
